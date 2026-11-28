@@ -1,9 +1,9 @@
 // 상품 목록 (관리자 화면에서 자동 저장돼요)
-const BRANDS=["Essello","Facefood","Celladix","Exoreju","Sug Sug","Altist","Hair","Other"];
+const BRANDS=["Essello & Facefood","Facefood","Celladix","Exoreju","Sug Sug","Altist","Hair","Other"];
 const PRODUCTS=[
  {
   "name": "Deep Exfoliation Gel",
-  "brand": "Essello",
+  "brand": "Essello & Facefood",
   "orig": 145000,
   "price": 145000,
   "cover": "photos/p1794751353640-0.webp",
@@ -16,7 +16,7 @@ const PRODUCTS=[
  },
  {
   "name": "Deep Clear Cleansing Cream",
-  "brand": "Essello",
+  "brand": "Essello & Facefood",
   "orig": 170000,
   "price": 80000,
   "cover": "photos/p1794752158839-0.webp",
@@ -223,7 +223,7 @@ const PRODUCTS=[
  },
  {
   "name": "On-Off 6 Cleanser",
-  "brand": "Essello",
+  "brand": "Essello & Facefood",
   "orig": 170000,
   "price": 170000,
   "cover": "photos/p1794752407110-0.webp",
@@ -235,7 +235,7 @@ const PRODUCTS=[
  },
  {
   "name": "Active Ampul Object",
-  "brand": "Essello",
+  "brand": "Essello & Facefood",
   "orig": 237000,
   "price": 237000,
   "cover": "photos/p1794752981622-0.webp",
@@ -247,7 +247,7 @@ const PRODUCTS=[
  },
  {
   "name": "Olivux Vitalizing Collagen Mask",
-  "brand": "Essello",
+  "brand": "Essello & Facefood",
   "orig": 159000,
   "price": 159000,
   "cover": "photos/p1794913800046-0.webp",
@@ -259,7 +259,7 @@ const PRODUCTS=[
  },
  {
   "name": "Intense soothing mask",
-  "brand": "Essello",
+  "brand": "Essello & Facefood",
   "orig": 94000,
   "price": 94000,
   "cover": "photos/p1794914469608-0.webp",
@@ -272,7 +272,7 @@ const PRODUCTS=[
  },
  {
   "name": "ACODERM Biregen Carboxyl Bifidus  Return Mask",
-  "brand": "Essello",
+  "brand": "Essello & Facefood",
   "orig": 237000,
   "price": 237000,
   "cover": "photos/p1794915300636-0.webp",
