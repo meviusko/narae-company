@@ -1,5 +1,5 @@
 // 상품 목록 (관리자 화면에서 자동 저장돼요)
-const BRANDS=["Essello & Facefood","Celladix 131 Line","Exoreju","Sug Sug","Altist","Hair","Other"];
+const BRANDS=["Essello & Facefood","Celladix 131 Line","Exoreju Anti Aging","Sug Sug","Altist","Hair","Other"];
 const PRODUCTS=[
  {
   "name": "Deep Exfoliation Gel",
@@ -309,7 +309,7 @@ const PRODUCTS=[
  },
  {
   "name": "Exoreju-Anti Aging",
-  "brand": "Exoreju",
+  "brand": "Exoreju Anti Aging",
   "orig": 369000,
   "price": 369000,
   "cover": "photos/p1796029879130-0.webp",
