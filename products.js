@@ -1,5 +1,5 @@
 // 상품 목록 (관리자 화면에서 자동 저장돼요)
-const BRANDS=["Essello & Facefood","Celladix","Exoreju","Sug Sug","Altist","Hair","Other"];
+const BRANDS=["Essello & Facefood","Celladix 131 Line","Exoreju","Sug Sug","Altist","Hair","Other"];
 const PRODUCTS=[
  {
   "name": "Deep Exfoliation Gel",
@@ -146,7 +146,7 @@ const PRODUCTS=[
  },
  {
   "name": "Celladix 131 5set",
-  "brand": "Celladix",
+  "brand": "Celladix 131 Line",
   "orig": 362000,
   "price": 362000,
   "cover": "photos/cc1.webp",
@@ -157,7 +157,7 @@ const PRODUCTS=[
  },
  {
   "name": "Celladix 131 Gel Cleanser",
-  "brand": "Celladix",
+  "brand": "Celladix 131 Line",
   "orig": 69000,
   "price": 69000,
   "cover": "photos/cc2.webp",
@@ -168,7 +168,7 @@ const PRODUCTS=[
  },
  {
   "name": "Celladix 131 Toner Mist",
-  "brand": "Celladix",
+  "brand": "Celladix 131 Line",
   "orig": 66000,
   "price": 66000,
   "cover": "photos/cc3.webp",
@@ -179,7 +179,7 @@ const PRODUCTS=[
  },
  {
   "name": "Celladix Balancing 131 Ampoule",
-  "brand": "Celladix",
+  "brand": "Celladix 131 Line",
   "orig": 79000,
   "price": 79000,
   "cover": "photos/cc4.webp",
@@ -190,7 +190,7 @@ const PRODUCTS=[
  },
  {
   "name": "Celladix Triple Retinol acne Wash Peel",
-  "brand": "Celladix",
+  "brand": "Celladix 131 Line",
   "orig": 98000,
   "price": 98000,
   "cover": "photos/cc5.webp",
@@ -201,7 +201,7 @@ const PRODUCTS=[
  },
  {
   "name": "Celladix 131 Capsule Cream",
-  "brand": "Celladix",
+  "brand": "Celladix 131 Line",
   "orig": 76000,
   "price": 76000,
   "cover": "photos/cc6.webp",
@@ -212,7 +212,7 @@ const PRODUCTS=[
  },
  {
   "name": "Celladix 7",
-  "brand": "Celladix",
+  "brand": "Celladix 131 Line",
   "orig": 0,
   "price": 0,
   "cover": "photos/cc7.webp",
