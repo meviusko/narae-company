@@ -248,8 +248,8 @@ const PRODUCTS=[
  {
   "name": "Olivux Vitalizing Collagen Mask",
   "brand": "Essello & Facefood",
-  "orig": 159000,
-  "price": 159000,
+  "orig": 126000,
+  "price": 126000,
   "cover": "photos/p1794913800046-0.webp",
   "imgs": [
    "photos/p1794913800046-0.webp",
