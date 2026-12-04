@@ -236,8 +236,8 @@ const PRODUCTS=[
  {
   "name": "Active Ampul Object",
   "brand": "Essello & Facefood",
-  "orig": 237000,
-  "price": 237000,
+  "orig": 151000,
+  "price": 151000,
   "cover": "photos/p1794752981622-0.webp",
   "imgs": [
    "photos/p1794752981622-0.webp",
